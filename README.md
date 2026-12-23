@@ -32,6 +32,8 @@ Gereksinim: Windows 10/11 ve Python 3.12. Docker yalnızca TestGenEval'in tam de
 
 Trello panosu: https://trello.com/b/emuhIVAc/rl-test-%C3%BCretici
 
+Kaynak kod: https://github.com/Yasin-Dikbas/rl-test-uretici
+
 ## Mimari
 
 ```
