@@ -319,6 +319,7 @@ def build_test_document(results: TestResults) -> None:
             "Doğrulama: coverage sonucunun coverage.py ile karşılaştırılması",
         ]
     )
+    doc.text(f"Testler ve kaynak kod: {REPOSITORY}")
     doc.heading("3. Özet")
     totals = results.totals
     doc.table(
