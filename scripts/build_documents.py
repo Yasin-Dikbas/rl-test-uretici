@@ -20,6 +20,7 @@ DOCS = PROJECT_ROOT / "docs"
 IMAGES = DOCS / "images"
 CUSTOMER = "Emin Borandağ"
 TASK_BOARD = "https://trello.com/b/emuhIVAc/rl-test-%C3%BCretici"
+REPOSITORY = "https://github.com/Yasin-Dikbas/rl-test-uretici"
 TEAM = (("Yasin Dikbaş", "242802021"), ("Tuncay Per", "242802049"))
 DELIVERY = "24 Aralık 2026"
 
@@ -298,6 +299,7 @@ def build_contract() -> None:
         ],
     )
     doc.text("Çalışma ortamı: Windows 10/11, Python 3.12, güncel bir web tarayıcısı")
+    doc.text(f"Kaynak kod deposu: {REPOSITORY}")
     doc.save("1_Yazilim_Sartnamesi.docx")
 
 
