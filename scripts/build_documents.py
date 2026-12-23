@@ -439,6 +439,7 @@ def build_report() -> None:
     )
     doc.heading("7. Görev takibi")
     doc.text(f"Görevler Trello panosunda izlenir: {TASK_BOARD}")
+    doc.text(f"Kaynak kod deposu: {REPOSITORY}")
     doc.save("3_Proje_Raporu.docx")
 
 
