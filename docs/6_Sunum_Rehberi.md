@@ -11,6 +11,7 @@
 6. **RL modeli:** Eğitim ve karşılaştırma grafiklerini göster.
 7. `testleri_calistir.bat`, SonarQube görüntüsü, iki oyun ve belgeler.
 8. **TaskBoard:** Trello panosunu göster: https://trello.com/b/emuhIVAc/rl-test-%C3%BCretici
+   Kaynak kod: https://github.com/Yasin-Dikbas/rl-test-uretici
 9. **Snake Game:** `snake_oyun.bat` ile oyunu aç, sonra `snake_testleri.bat` ile 6 testi çalıştır (3 PASS, 3 FAIL). Ayrıntılar `docs/7_Snake_Game.docx` içinde.
 
 ## Gelebilecek sorular
