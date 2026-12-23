@@ -1,0 +1,6 @@
+{
+  "Small67/50": {
+    "reason": "'try:' satırının gövdesi ve except bloğu yoktu (IndentationError); satır kaldırıldı.",
+    "source": "def lower_case(txt: str) -> str:\n    \"\"\"\n    Converts a given string to lowercase.\n\n    Args:\n        txt (str): The string to be converted to lowercase.\n\n    Returns:\n        str: The lowercase version of the input string.\n    \"\"\"\n    return txt.lower()\n"
+  }
+}

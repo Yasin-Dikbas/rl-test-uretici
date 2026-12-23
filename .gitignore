@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+.scannerwork/
+*.egg-info/
+desktop.ini
+/build/
+snake_game/err-*.txt

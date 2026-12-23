@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rltest"
+version = "1.0.0"
+description = "Reinforcement learning based automatic test case generator for Python"
+requires-python = ">=3.12"
+dependencies = [
+    "gymnasium", "networkx", "numpy", "openpyxl", "pandas", "plotly",
+    "pytest", "pyvis", "radon", "streamlit",
+]
+
+[project.optional-dependencies]
+dev = ["coverage", "selenium", "datasets", "pytest-cov", "ruff", "python-docx"]
+games = ["pygame"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "games"]
+
+[tool.ruff]
+line-length = 100
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "N"]
+
+[tool.coverage.run]
+# The sandbox uses sys.settrace itself, so coverage.py measures with sys.monitoring.
+core = "sysmon"
+patch = ["subprocess"]
+parallel = true
+source_pkgs = ["rltest", "battleship", "maze_mouse"]

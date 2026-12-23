@@ -1,0 +1,6 @@
+TC-S1	Oyun açılışı	Yılan alanın ortasında başlar, fare alanın içinde oluşur	Baş (322,243), uzunluk indeksi 1, fare (296,427)	PASS
+TC-S2	Yön tuşları (d, s)	d ile baş 10 piksel sağa, s ile 10 piksel aşağı gider	Baş (322,243) -> (332,253)	PASS
+TC-S3	Duvara çarpma	Sol duvara çarpınca "You Lost" mesajı çıkar, oyun durur	Mesaj: You Lost; zamanlayıcı çalışıyor: False	PASS
+TC-S4	Fareyi yiyince uzama	Uzunluk 1 artar ve yeni parça ekranda görünür	Uzunluk indeksi 2; yeni parça forma eklendi: False	FAIL
+TC-S5	Kaybettikten sonra tuşa basma	Oyun bittikten sonra yılan yeniden hareket etmez	Mesaj: You Lost; w sonrası zamanlayıcı çalışıyor: True	FAIL
+TC-S6	Büyük harf tuş (Caps Lock açık)	D tuşu da yılanı sağa götürür	Baş x: 322 -> 322	FAIL
